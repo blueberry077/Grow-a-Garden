@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link href="index.css" rel="stylesheet" type="text/css" >
+		<link rel="icon"  href= >
+		<link href='https://fonts.googleapis.com/css?family=Comic Relief' rel='stylesheet'>
+		<link rel="icon" type="image/png" href="icon.png" />
+		<title> Grow-a-Garden - Architecture</title>
+		<script src="index.js" defer></script>
+	</head>
+	<body>
+		<img id="img_main" src="Photos\Image_du_jeu.png"></img>
+		<HR/>
+		<h1> Architecture du projet </h1>
+		<p>
+			Cette section permet de visualiser le fonctionnement de certains composants du jeu sous
+			forme de diagrammes et de schémas.
+		</p>
+		<h1 id= "Sommaire_titre_1"> Sommaire </h1>
+		<a id= "Sommaire_titre" href= "#Archi_gen"> Architecture générale du moteur </a>
+			<a id= "Sommaire" href= "#Boucle_main"> Boucle principale </a>
+			<a id= "Sommaire" href= "#Moteur_jeu"> Moteur du jeu </a>
+			<a id= "Sommaire" href= "#Scene_syst"> Système de scènes </a>
+			<a id= "Sommaire" href= "#Camera"> Système de caméra </a>
+			<a id= "Sommaire" href= "#Météo"> Météo </a>
+			<a id= "Sommaire" href= "#Gestion_global_state"> Gestion état global </a> <BR/>
+		<h3 id="Archi_gen"> Architecture générale du moteur </h3>
+			<p> Architecture du jardin (garden.py)</p> 
+			<img id="diagrammes"  src="Diagrammes/Diagramme_garden.png"> </img> <BR/>
+			<p> Système de sauvergarde (save.py)</p> 
+			<img id="diagrammes" src="Diagrammes/Diagramme_sauvegarde.png"> </img>
+			<HR/>
+		<h3 id="Boucle_main"> Boucle principale (main.py)<h3>
+			<img id="diagrammes" src= "Diagrammes/Diagramme_moteur.png"> </img>
+			<HR/>
+		<h3 id="Moteur_jeu"> Moteur du jeu </h3>
+			<p>Le moteur du jeu constitue tous les fichiers utilisés par les fichiers scenes.</p>
+			<img id="diagrammes2" src="Diagrammes/Diagramme_etat_global.png"> </img>
+			<HR/>
+		<h3 id="Scene_syst"> Système de scènes (sceneGame.py)</h3>
+			<img id="diagrammes3" src= "Diagrammes/Diagramme_scenes.png"></img>
+			<HR/>
+		<h3 id="Camera"> Système de camera (camera.py)</h3>
+			<img id="diagrammes2" src= "Diagrammes/Diagramme_camera.png"></img>
+			<p>
+				Les positions écran prennent pour repère le coin haut-gauche du monde dans un repère orthonormmé en pixels.<BR>
+				Les positions monde prennent comme repère le centre du monde "0,0" comme centre d'un repère orthonormé en pixels. <BR>
+				Le coin haut-gauche du "monde" est toujours 0,0 en terme d'écran. <BR>
+				"x" et "y" sont en position monde <BR>
+				tandis que "relx" et "rely" sont en position relative. <BR>
+			</p>
+			<UL>
+					<LI> la caméra : le plus petit rectangle </LI>
+					<LI> le clip-plane (tout ce qui est en dehors de cette zone n'est pas affiché) : le rectangle de taille moyenne </LI>
+					<LI> le monde : le grand rectangle </LI>
+			</UL>
+			<HR/>
+		<h3 id="Météo"> Météo (weather.py) </h3>
+			<img id="diagrammes2" src= "Diagrammes/Diagramme_weather.png"></img>
+			<HR/>
+		<h3 id="Gestion_global_state"> Gestion de l'état global</h3>
+			<p>Les fichiers moteurs-gameplay stockent leurs valeur et données dans globals.gameState pour<br>
+				qu'elles soit accessible pour tous les composants.</p>
+		<form action="index.html">
+		<button type=submit> Retour à la page d'accueil </button></form>
+	</body>
+</html>

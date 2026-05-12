@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link href="index.css" rel="stylesheet" type="text/css" >
+		<link rel="icon"  href= >
+		<link href='https://fonts.googleapis.com/css?family=Comic Relief' rel='stylesheet'>
+		<link rel="icon" type="image/png" href="icon.png" />
+		<title>Grow-a-Garden - Gameplay</title>
+		<script src="index.js" defer></script>
+		<!-- Ton inspiré des manuels des aciens jeux vidéos -->
+	</head>
+	<body>
+		<img id="img_main" src="Photos\Image_du_jeu.png"></img>
+		<HR/>
+		<h1 id= "Sommaire_titre_1"> Sommaire </h1>
+			<a id="Sommaire_titre" href="#Interface">1. Interface du jeu </a>
+			<a id= "Sommaire_titre" href= "#Bonne_Santé">2. Garder ses plantes en bonne santé</a>
+			<a id= "Sommaire_titre" href= "#Boucle_jeu">3. Boucle de jeu </a>
+			<a id= "Sommaire" href= "#Planter"> Planter </a>
+			<a id= "Sommaire" href= "#Récuperer"> Récuperer de l'argent </a>
+			<a id= "Sommaire" href= "#Acheter"> Acheter des graines </a>
+			<a id= "Sommaire" href= "#Déplacer"> Déplacer </a>
+			<a id= "Sommaire" href= "#Vendre"> Vendre </a>
+			<a id= "Sommaire" href= "#Améliorer"> Améliorer </a>
+			<a id= "Sommaire_titre" href= "#Main_syst">4. Système principal </a>
+			<a id= "Sommaire" href= "#Plantes"> Les plantes </a>
+			<a id= "Sommaire" href= "#Météo"> La météo </a>
+			<a id= "Sommaire" href= "#Pause"> Mettre le jeu en pause </a>
+			<a id= "Sommaire" href= "#Accelerer"> Accélerer le jeu </a>
+			<a id= "Sommaire" href= "#Sauvegarde"> Sauvegarde </a>
+			<a id= "Sommaire" href= "#Bilan">Récapitulatif annuel</a>
+			<a id= "Sommaire" href= "#Config"> Configuration </a>
+			<a id= "Sommaire" href= "#Astuces">Astuces du Maître du jardin</a>
+		<BR/>
+		<HR/>
+		<!-- Interface du jeu -->
+		<h2 id="Interface">1. Interface du jeu 🖥️</h2>
+		<img  id="gif" src="Diagrammes\Doc_interface.png"> </img>
+		<HR/>
+		<!-- Comment gagner? -->
+		<h2 id="Bonne_Santé">2. Garder ses plantes en bonne santé 🌸</h2>
+			<p>Chaque plante 🌿 possède des statistiques 📊 qui déterminent sa <b>capacité à résister</b> aux conditions météos 🌦️.<br>
+			Si les statistiques sont <b>inférieures</b> aux conditions actuelles 🌡️💨❄️, vos plantes <b>se détérioreront</b> 💀.<br>
+			Surveillez-les régulièrement 👀 et améliorez-les 🛠️ !</p>
+		<HR/>
+		<h2 id ="Boucle_jeu">3. Boucle de jeu </h2>
+			<!-- Planter  -->
+			<h3 id="Planter">Planter 🌱</h3>
+			<p>Pour commencer et planter des graines, choisissez une case vide et faite un <b>clic gauche 🖱️</b> pour y planter une graine.<br>
+			Vous verrez vos plantes pousser rapidement ⏱️.</p>
+			<img id="gif" src= "Videos\Planter.gif"></img>
+			<ul>
+				<li>💡 Astuce : Vous commencez avec 3 graines 🌱, plantez-les au plus vite!</li>
+				<li>💡 Astuce : Lorsque vous plantez une graine 🌿, elle reste invincible pendant <b>20 secondes</b>. Ce qui vous laisse le temps de l'améliorer 🛠️.</li>
+			</ul>
+			<HR/>
+			<!-- Récuperer de l'argent  -->
+			<h3 id ="Récuperer"> Récuperer de l'argent 💰</h3>
+			<p> Pour planter plus de graines, il vous faut de l'argent💰. Faite un <b>clic gauche 🖱️</b> sur une plante 🪴 qui à poussée completement pour récuperer $1 💵.</p>
+			<img id="gif" src= "Videos\Recuperer.gif"></img>
+			<ul>
+				<li>💡 Astuce : Pour gagner plus d'argent, plantez plus de graines.</li>
+			</ul>
+			<HR/>
+			<!-- Acheter des graines  -->
+			<h3 id="Acheter"> Acheter des graines 🛍️</h3>
+			<p> Vous avez de l'argent mais de graines ? Pas de problème ! cliquez 🖱️ sur le bouton <b>"Acheter une graine"</b> et le tour est joué !</p>
+			<img id="gif" src= "Videos\Acheter.gif"></img>
+			<ul>
+				<li>💡 Astuce : Achetez des graines seulement si ça correspond à votre plan.</li>
+			</ul>
+			<HR/>
+			<!-- Déplacer -->
+			<h3 id="Déplacer"> Déplacer 📍</h3>
+				<p> Il arrive de planter une graine au mauvais endroit sur la grille, pas de panique! Faites un <b>clic droit 🖱️</b> sur la plante que vous voulez déplacer,<br>
+				sélectionnez l'option <b>"Déplacer"</b> et plus qu'à faire un clic gauche 🖱️ la case où vous voulez la replanter 🌱. </p>
+				<img id="gif" src= "Videos\Deplacer.gif"></img>
+				<ul>
+					<li>💡 Astuce : Vous pouvez déplacez vos graines à des endroits stratégiques 🎯 qui favoriseront la résistance de votre jardin 📈.</li>
+				</ul>
+				<HR/>
+			<!-- Vendre -->
+			<h3 id="Vendre"> Vendre 💸</h3>
+				<p> Si votre plante est trop faible 🪫 vous pouvez en profiter pour la vendre 💸 à un bon prix. Il suffit de faire un clic droit et de sélectionner l'option "Vendre".<br>
+				Plus la plante a des améliorations ↗️, plus la plante rapportera beaucoup ↗️.</p>
+				<BR>
+				<img id="gif" src= "Videos\Vendre.gif"></img>
+				<HR/>
+			<!-- Améliorer -->
+			<h3 id="Améliorer"> Améliorer 🔧</h3>
+			<p>❗ Vite, vos plantes ne vont pas bien! Améliorez-les 🛠️! Faites <b>clic droit 🖱️</b> et sélectionner l'option <b>"Améliorer"</b>.<br>
+				Ensuite, faites <b>double clic gauche 🖱️</b> sur l'amélioration souhaitée 🚀.<br>
+				Chaque amélioration augmente la statistique choisie de <b>0,25</b>.</p>
+			<img id="gif" src= "Videos\Ameliorer.gif"></img>
+			<ul>
+				<li>💡 Astuce : Améliorer une plante <b>remet sa santé à 100</b> 💯! Utilisez cette astuce en cas de situation critique.</li>
+			</ul>
+			<HR/>
+		
+		<h2 id ="Main_syst">4. Systèmes principaux </h2>
+			<!-- https://stackoverflow.com/questions/66433869/how-do-i-add-an-image-beside-a-table -->
+			<h3 id ="Plantes"> Les plantes 🌿</h3>
+			<div id="container">
+				<div id ="imgdiv">  
+					<img src= "Videos\plante.gif">
+				</div>
+				<div id ="tablediv">
+					<table>
+							<TR>
+								<TD> Rés. Chaleur </TD>
+								<TD id="info_td"> Résistance à la chaleur 🔥</TD>
+							</TR>
+							<TR>
+								<TD> Rét. D'eau </TD>
+								<TD id="info_td"> La captation de l'eau 💧</TD>
+							</TR>
+							<TR>
+								<TD> Rés. Froid </TD>
+								<TD id="info_td"> Résistance au froid ❄️</TD>
+							</TR>
+							<TR>
+								<TD> Rés. Vent</TD>
+								<TD id="info_td"> Résistance au vent 💨</TD>
+							</TR>
+							<TR>
+								<TD> Santé </TD>
+								<TD id="info_td"> Santé de la plante (si celle-ci est à 0, la plante meurt 💀) </TD>
+							</TR>
+						</table>
+					</div>
+				</div>
+			</div>
+			<p>Les plantes se partagent entre-elles, <b>30%</b> de leur statistiques propres.</p>
+			<HR>
+			<h3 id ="Météo"> La météo 🌤️🌦️⛈️</h3>
+				<h4> Vent 🍃️</h4>
+				<p> Les plantes peuvent être plus résistantes au vent avec les améliorations.</p>
+				<BR>
+				<img id="gif" src= "Videos\Vents.gif"></img>
+				<h4> Temperature 🌡️</h4>
+				<p> Plus la température 🌡️ augmente, plus la résistance à la chaleur est utile 🪛. Plus la temperature diminue plus  plus la résistance au froid est utile 🪛. </p>
+				<h4> Pluie 🌧️</h4>
+				<img id="gif" src= "Videos\Pluie.gif"></img>
+				<h4> Neige ❄️</h4>
+				<img id="gif" src= "Videos\Neige.gif"></img>
+				<h4> Orages ⛈️</h4>
+				<img id="gif" src= "Videos\Orage.gif"></img>
+				<HR>
+			<h3 id ="Pause"> Mettre le jeu en pause ⏸️</h3>
+			<p> Vous avez quelque chose à faire mais vous ne voulez pas quitter le jeu ? Il suffit d'appuyer sur la touche "G" ⌨️ pour mettre le jeu en "gel" ❄️ puis réappuyer sur "G" ⌨️ pour revenir au jeu.</p>
+			<img id="gif" src= "Videos\Pause.gif"></img>
+			<HR>
+			<h3 id ="Accelerer"> Accélerer le jeu ⏩️</h3>
+			<p> Pour accélerer le jeu, il suffit de maintenir la touche "F" ⌨️ pour accélerer le jeu et de lacher la touche pour revenir au jeu avec la vitesse de base. </p> <BR> <p> ⚠️Attention : lorsque vous accelerer le jeu vos plantes peuvent quand même mourir.</p>
+			<BR>
+			<img id="gif" src= "Videos\Accelerer.gif"></img>
+			<HR>
+			<h3 id="Sauvegarde"> Sauvegarde 💾</h3>
+			<p> Vous pouvez quitter le jeu en toute sécurité 🛡️ <b>sans perdre votre progression</b> 📈, en appuyant sur <b>la touche "Echap".</b><br>
+			Lorsque vous revenez sur l'écran titre du jeu, il suffit de cliquer 🖱️ sur l'option <b>"Continuer"</b>
+			</p>
+			<img id="gif" src= "Videos\Sauvegarde.gif"></img>
+			<HR>
+			<h3 id="Bilan"> Récapitulatif annuel 📊</h3>
+			<p> Lorsque qu'on passe à l'année suivante l'écran change pour montrer un bilan de l'année 📝 avec:
+			<ul>
+				<li>le nombre de plantes dans le jardin 🌿</li>
+				<li>le nombre de plantes plantés 🌱</li>
+				<li>le nombre de plantes mortes 🪦</li>
+				<li>le revenu total 💵</li>
+			</ul>
+			<img id="gif" src= "Videos\Bilan.gif"></img>
+			<HR>
+			<h3 id="Config"> Configurations ⚙️</h3>
+				<p> Les configuratiosn se font via un fichier CSV <b>"configs.csv"</b> 📄 se situant dans le dossier <b>"data"</b> 📂.<br>
+				Il est préférable d'utiliser un outil comme <b>LibreOffice Calc</b> ou <b>Excel</b> pour un bon formattage. Voici ce qu'il est
+				possible de modifier: </p>
+				<table>
+					<TR>
+						<TD id = "titre_tab"> Setting </TD>
+						<TD id = "titre_tab" > Value </TD>
+					</TR>
+					<TR>
+						<TD id = "titre_tab"> Longueur initiale </TD>
+						<TD id = "titre_tab" > 800 </TD>
+					</TR>
+					<TR>
+						<TD id = "titre_tab"> Hauteur initiale </TD>
+						<TD id = "titre_tab" > 600 </TD>
+					</TR>
+					<TR>
+						<TD id = "titre_tab"> Plein écran </TD>
+						<TD id = "titre_tab" > 0 </TD>
+					</TR>
+					<TR>
+						<TD id = "titre_tab"> Autosave </TD>
+						<TD id = "titre_tab" > 1 </TD>
+					</TR>
+				</table>
+				<p> Pour "Plein écran" et "Autosave", le 1 = "activé" et le 0 = "désactivé".<br>
+				Si ce fichier disparaît, le jeu utilise des configurations de base. </p>
+			<HR>
+			<h3 id="Astuces"> Astuces du Maître du jardin 💡 </h3>
+			<ul>
+				<li> 💡 Astuce 1 : Si vous faites un carrée de 3x3 de plantes cela créer une <b>synergie</b> ⚡ qui augmente les statistiques des plantes.</li>
+				<li> 💡 Astuce 2 : Privilégiez l'amélioration des plantes à l'achat des graines 🎯.</li>
+				<li> 💡 Astuce 3 : Entourez les plantes faibles de plantes améliorez pour les protéger 🛡️.</li>
+				<li> 💡 Astuce 4 : La première année, il ne fait pas très chaud ☀️ en été donc pas la necessité d'améliorer la résistance à la chaleur 🔥.</li>
+			</ul>
+		<form action="index.html">
+		<button type=submit> Retour à la page d'accueil </button></form>
+	</body>
+</html>

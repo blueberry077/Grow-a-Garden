@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link href="index.css" rel="stylesheet" type="text/css" >
+		<link rel="icon"  href= >
+		<link href='https://fonts.googleapis.com/css?family=Comic Relief' rel='stylesheet'>
+		<link rel="icon" type="image/png" href="icon.png" />
+		<title>Grow-a-Garden - Structure du Projet</title>
+		<script src="index.js" defer></script>
+	</head>
+	<body>
+		<img id="img_main" src="Photos\Image_du_jeu.png"></img>
+		<HR/>
+		<p> Le code du jeu suit une convention du nommage strict afin de garder de l'ordre et prioriser l'harmonie. </p>
+			<ul>
+				<li>Les fonctions : snake_case</li>
+				<li>Les variables : snake_case</li>
+				<li>Constantes (principalement dans globals.py) : UPPER_SNAKECASE</li>
+			</ul>
+				<p>Tous les fichiers du jeu sont présents ici:
+			<pre>
+Grow-a-Garden/
++--data/                         Dossier des données du jeu
+|  +--configs.csv                Ficher de configurations
+|  +--fonts/                     Dossier des polices d'écriture
+|  |  +--ComicRelief-Regular.ttf
+|  |  +--ComicRelief_OFL.txt
+|  +--images/                    Dossier des images
+|  |  +--trophees-logo.png
+|  |  +--upgrade/                Dossier des images pour les améliorations
+|  |  |  +--cold.png
+|  |  |  +--cold_inv.png
+|  |  |  +--fire.png
+|  |  |  +--fire_inv.png
+|  |  |  +--water.png
+|  |  |  +--water_inv.png
+|  |  |  +--wind.png
+|  |  |  +--wind_inv.png
+|  +--musics/                    Dossier des musiques
+|  |  +--theme2.mp3
+|  |  +--theme3.mp3
+|  +--sounds/                    Dossier des sons
+|  |  +--money.wav
+|  |  +--page.wav
+|  |  +--pop1.wav
+|  |  +--pop2.wav
+|  |  +--rain.wav
+|  |  +--snow.wav
+|  |  +--thunder.wav
++--devnotes/                     Notes internes de développement
+|  +--Notes_Lucas.txt
+|  +--Notes_Marc.txt
+|  +--screenshots/
++--docs/                         Dossier du Guide du joueur
+|  +--architecture.html
+|  +--Diagrammes/                Dossier des diagrammes
+|  |  +--Diagramme_camera.png
+|  |  +--Diagramme_etat_global.png
+|  |  +--Diagramme_garden.png
+|  |  +--Diagramme_moteur.png
+|  |  +--Diagramme_sauvegarde.png
+|  |  +--Diagramme_scenes.png
+|  |  +--Diagramme_weather.png
+|  |  +--Doc_interface.png
+|  +--FAQ.html
+|  +--gameplay.html
+|  +--icon.png
+|  +--index.css
+|  +--index.html
+|  +--Index.js
+|  +--Photos/                    Dossier des images
+|  |  +--Image_du_jeu.png
+|  |  +--Image_du_jeu_1.png
+|  |  +--Image_du_jeu_2.png
+|  |  +--Image_du_jeu_3.png
+|  |  +--Image_du_jeu_4.png
+|  |  +--Image_du_jeu_5.png
+|  |  +--Image_du_jeu_6.png
+|  |  +--Image_du_jeu_7.png
+|  |  +--plante.png
+|  +--structure_du_projet.html
+|  +--Videos/                    Dossier des vidéos
+|  |  +--Accelerer.gif
+|  |  +--Acheter.gif
+|  |  +--Ameliorer.gif
+|  |  +--Bilan.gif
+|  |  +--Deplacer.gif
+|  |  +--Examiner.gif
+|  |  +--Neige.gif
+|  |  +--Orage.gif
+|  |  +--Pause.gif
+|  |  +--plante.gif
+|  |  +--Planter.gif
+|  |  +--Pluie.gif
+|  |  +--Recuperer.gif
+|  |  +--Sauvegarde.gif
+|  |  +--Vendre.gif
+|  |  +--Vents.gif
++--image.png
++--LICENCE.txt
++--presentation.md
++--README.md
++--requirements.txt
++--sources/                      Dossier des fichiers Python
+|  +--audio.py
+|  +--audioMgr.py
+|  +--camera.py
+|  +--config.py
+|  +--date.py
+|  +--engine.py
+|  +--event.py
+|  +--fade.py
+|  +--fault.py
+|  +--font.py
+|  +--garden.py
+|  +--globals.py
+|  +--inputs.py
+|  +--interface.py
+|  +--interp.py
+|  +--main.py
+|  +--parts.py
+|  +--pen.py
+|  +--plant.py
+|  +--player.py
+|  +--save.py
+|  +--sceneBase.py
+|  +--sceneCredits.py
+|  +--sceneGame.py
+|  +--sceneLogo.py
+|  +--sceneRecap.py
+|  +--scenes.py
+|  +--sceneTitle.py
+|  +--textures.py
+|  +--tools/                     Dossier des fichiers outils Python
+|  |  +--fct_count.py
+|  |  +--lutgen.py
+|  |  +--temperature_sine.py
+|  +--util.py
+|  +--weather.py
++--title.gif
+			</pre> </P>
+			<HR/>
+		<form action="index.html">
+		<button type=submit> Retour à la page d'accueil </button></form>
+	</body>
+</html>

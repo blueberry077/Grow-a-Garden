@@ -1,0 +1,110 @@
+body{
+	background-color : black ; 
+	color : white ;
+	font-family : "Comic Relief";
+	src: url('../data/fonts/ComicRelief-Regular.ttf');
+	/* https://fonts.google.com/selection/embed  */
+	/* https://www.w3schools.com/howto/tryit.asp?font=Comic%20Relief */
+}
+
+a {
+	color: white;
+}
+
+button {
+	background-color: black;
+	color: white;
+	font-family : "Comic Relief";
+	padding: 10px;
+	font-size: 1rem;
+	border: 5px solid white;
+	border-radius: 15px;
+	cursor: pointer;
+}
+
+/* https://www.w3schools.com/css/css3_buttons_hover.asp */
+button:hover {
+  background-color: white;
+	font-weight: bold;
+  color: black;
+}
+
+#imgdiv
+{
+   float:left;
+}
+#datadiv
+{
+   float:right
+}
+#container
+{
+   display: inline-block
+}
+
+#diagrammes{
+	width : 300px;
+}
+
+#diagrammes2{
+	width : 500px;
+}
+
+#diagrammes3{
+	width : 600px;
+}
+
+#img_main{
+	display: block;
+	max-height:150px;
+	width: auto;
+	margin: auto;
+}
+
+#gif{
+	width : 50% ;
+}
+
+#Sommaire_titre_1{
+	text-align : center ;
+	margin: 0 auto;
+	display:block;
+	font-size : 30px ;
+	font-family : "Comic Relief";
+}
+#Sommaire{	
+	text-align : center ;
+	margin: 0 auto;
+	display:block;
+	font-size : 15px ;
+	font-family : "Comic Relief";
+}
+
+#Sommaire_titre{
+	font-size : 20px ;
+	text-align : center ;
+	margin: 0 auto;
+	display:block;
+}
+
+table{
+	border : 1px solid white ;
+}
+
+TD{
+	border : 1px solid white ;
+	min-width : 150px ;
+	padding: 5px;
+}
+
+#info_td {
+	width: 650px;
+}
+
+HR{
+	border-color : black ;
+}
+
+img {
+	padding: 30px;
+}

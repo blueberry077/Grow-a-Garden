@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link href="index.css" rel="stylesheet" type="text/css" >
+		<link rel="icon"  href= >
+		<link href='https://fonts.googleapis.com/css?family=Comic Relief' rel='stylesheet'>
+		<link rel="icon" type="image/png" href="icon.png" />
+		<title>Grow-a-Garden - FAQ</title>
+		<script src="index.js" defer></script>
+	</head>
+	<body>
+		<img id="img_main" src="Photos\Image_du_jeu.png"></img>
+		<h1> FAQ </h1>
+		<h2 href="#Documentation"> Documentation 📖</h2>
+			<a href= "#Q1"> Q1 : À qui s'addresse la documentation ? </a> <BR/>
+			<a href= "#Q2"> Q2 : À quoi sert la documentation ?</a> <BR/>
+			<a href= "#Q3"> Q3 : Que contient la documentation ?</a> <BR/>
+			
+		<h2 href="#Technique"> Technique ⚙️</h2>
+			<a href= "#Q4"> Q1 : Quelles ont été les principales difficultés techniques rencontrées ? </a> <BR/>
+			<a href= "#Q5"> Q2 : Quelles améliorations pourraient être ajoutées dans une future version ? </a> <BR/>
+			<a href= "#Q6"> Q3 : Combien de temps à pris le projet ? </a> <BR/>
+			<a href= "#Q7"> Q4 : Comment fonctionnent les différents composants du jeu ? (météo, sauvegarde, jardin, joueur, ...) </a> <BR/>
+			
+		<h2 href="#Design"> Design 🎨</h2>
+			<a href= "#Q8"> Q1 : Comment l'idée du jeu est-elle née ? </a> <BR/>
+			<a href= "#Q9"> Q2 : Pourquoi le jeu a un style si minimaliste et d'où vient-il ? </a> <BR/>
+			<a href= "#Q10"> Q3 : Pourquoi les plantes ont-elles différentes couleurs ? </a> <BR/>
+			
+		<h2 href="#Organisation"> Organisation du projet 🗂️</h2>	
+			<a href= "#Q11"> Q1 : Comment les tâches ont-elles été réparties entre les membres de l'équipe? </a> <BR/>
+			<a href= "#Q12"> Q2 : Pourquoi la documentation du projet est-elle réalisée en HTML? </a> <BR/>
+			<a href= "#Q13"> Q3 : Comment avez-vous organisé le travail pendant le projet? </a> <BR/>
+			<a href= "#Q14"> Q4 : Concernant l'usage de l'IA. </a> <BR/>
+		<HR>
+		<h2 id="Documentation"> Documentation 📖</h2>
+			<p id="Q1"> Q1 : Elle s'addresse à ceux qui veulent jouer au jeu et à ceux qui s'intéresse à comment le jeu fonctionne. </p>
+			<p id="Q2"> Q2 : Cela sert à aider à la compréhension du jeu. </p>
+			<p id="Q3"> Q3 : La documentation contient la structure du projet, l'architecture du jeu et une sorte de guide du jeu. </p>
+		<h2 id="Technique"> Technique ⚙️</h2>
+			<p id="Q4"> Q1 : En toute honnêteté, le jeu n'a pas été difficile à coder. Je connaissais déjà le fonctionnement
+							de certains systèmes comme pour le moteur, les systèmes de scène, etc, donc tout était simple. La
+							seule difficulté a été le système de caméra, qui a été complexe à imaginer. - Marc-Daniel DALEBA </p>
+			<p id="Q5"> Q2 : Beaucoup de choses ont dû être coupées à cause du manque de temps et la complexité du game design
+							mais, je suis heureux du rendu final. Dans une future version, j'aimerais donner des états à la plante:
+							Malade, Gelée, En feu, etc et avoir plus d'événements au lieu de seulement la pluie, la pluie avec de l'orage
+							même si ça se joue bien pour l'instant. - Marc-Daniel DALEBA </p>
+			<p id="Q6"> Q3 : Le projet a débuté le Mercredi 14 janvier 2026 précisément, donc d'ici le 27 mars 2026, ça fait,
+							73 jours. En réalité, pas vraiment avec l'école, les heures de sommeil, les jours de repos.
+							Pendant toute les vacances de mars, je n'ai pas travaillé sur le jeu. Approximativement, voilà
+							comment a été divisé le temps: <BR>
+							- 70% game design <BR>
+							- 2% effets sonores <BR>
+							- 3% musiques <BR>
+							- 30% développement Pygame <BR>
+							- 8% autre mais j'ai oublié <BR>
+							- 1% graphismes <BR>
+							- 20% guide / documentation (en parallèle) <br>
+							- Marc-Daniel DALEBA</p>
+							<p> Pour ma part voici approximativement comment mon temps à été divisé :<BR>
+							- 93% guide / documentation <BR>
+							- 5% développement Pygame <BR>
+							- 2% graphismes <BR>
+							- Lucas LALLEMAND <BR></p>
+			<p id="Q7"> Q4 : La plupart de ces systèmes sont expliqués dans [Architecture du jeu] - Marc-Daniel DALEBA </p>
+			
+		<h2 id="Design"> Design 🎨</h2>
+			<p id="Q8"> Q1 : L'idée du jeu vient du thème "Nature et Informatique". De base l'idée du jeu était un jeu de
+							création de plante à partir du système de Lindenmayer mais très vite. La difficulté aurait de
+							designer l'interface entre le joueur et le créateur de plante, savoir quand une plante a fini de
+							pousser et comment afficher pour que tout aille ensemble. Donc je suis parti sur un système simple
+							de <a href="https://fr.wikipedia.org/wiki/R%C3%A9cursivit%C3%A9">récursivité</a>, un système utilisé dans
+							l'affichage de plante. Bref, de la création de plante -> gestion de plante et pour coller encore
+							plus au temps rien de mieux des des événements météo qui affectent les plantes qui le joueur devra
+							"muter" (de base c'était des mutations) pour survivre. Tout s'est simplifier pour arriver au jeu
+							final. - Marc-Daniel DALEBA </p>
+			<p id="Q9"> Q2 : Le style minimaliste vient de la miniature de cette vidéo : <a href="https://www.youtube.com/watch?v=TOPxa1xIG5Q">Animating Procedural Plant Growth (L System Lerp)</a>
+							lors de mes recherches sur le L-système. Le style vient également du fait que les graphismes ne sont
+							pas mon fort et devoir créer des graphismes cohérent tout au long du développement aurait été un enfer.
+							Donc deux couleur safe (noir et blanc). La police "Comic Relief" vient du fait que le prototype utilisait
+							"Comic Sans MS" pour le fun mais c'est resté. - Marc-Daniel DALEBA </p>
+			<p id="Q10"> Q3 : Les plantes ont différentes couleurs pour pouvoir les distinguer visuellement et ajouter un
+							côté esthétique au jardin. - Marc-Daniel DALEBA </p>
+		
+		<h2 id="Organisation"> Organisation du projet 🗂</h2>	
+			<p id="Q11"> Q1 : Les tâches ont été réparties selon nos compétences pour accélérer la vitesse du projet. Ayant un passé
+						dans la programmation en général et ayant des compétences artistiques tandis que Lucas en Web, je me suis
+						dit qu'il était bon qu'il s'occupe du guide et un peu du développement et vice-versa. Le HTML, CSS et JS étant
+						au programme NSI, je trouve que l'équilibre technique est bien. - Marc-Daniel DALEBA </p>
+			<p id="Q12"> Q2 : La documentation est réalisée en HTML tout simplement pour coller au programme de NSI. Le Markdown
+						est utilisé pour le README.md du dépôt. - Marc-Daniel DALEBA </p>
+			<p id="Q13"> Q3 :  Etant à la direction du projet, j'ai donné des instruction à Lucas et il m'envoyait des retours. Il y
+								a eu plusieurs longs échanges fastidieux mais c'est une expérience sympa. - Marc-Daniel DALEBA  </p>
+			<p id="Q14"> Q4 : Concernant l'usage de l'IA, aucun code, aucun son, aucune musique et aucune image dans l'entièreté du projet
+							n'a été réalisé avec une intelligence artificielle. L'IA m'a aidé à challenger des idées de game design mais
+							honnêtement c'est pareil que de demander à quelqu'un d'expérimenté, son avis sur le gameplay. L'IA a été utilisée
+							pour corriger quelques fautes d'orthographes et de formulations dans mes modifications du Guide. - Marc-Daniel DALEBA </p>
+							<p> Pour l'usage de l'IA, aucune partie de la documentation ne vient de l'IA. - Lucas LALLEMAND </p>
+		<HR/>
+		<form action="index.html">
+		<button type=submit> Retour à la page d'accueil </button></form>
+	</body>
+</html>
