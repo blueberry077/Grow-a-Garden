@@ -1,0 +1,204 @@
+2026-03-27
+
+Marc-Daniel - AJOUT DE FICHIERS
+	. Ajout de presentation.md
+
+Marc-Daniel	- MISE A JOUR DU CODE
+	. Ajout Copyright licence GPL v3
+	. Docstring
+	. Finitions
+
+Marc-Daniel - MISE A JOUR DOC
+	. Réécriture du Guide
+
+2026-03-26
+
+Marc-Daniel - MISE A JOUR DU CODE
+	. Ajout de la docstring sur tous les fichiers Python
+
+2026-03-25
+
+Marc-Daniel - AJOUT DE FICHIERS
+	. Ajout de devnotes/ contenant les différentes notes de mise à jour
+	. Ajout de README.md
+	. Ajout de LICENCE.txt (licence GPLv3)
+	. Ajout de title.gif
+	. Ajout de requirements.txt
+
+2026-03-24
+
+Marc-Daniel - AJOUT DE FICHIERS
+	. Ajout de data/musics/
+	. Ajout de data/musics/theme2.mp3
+	. Ajout de data/musics/theme3.mp3
+	. Ajout de data/sounds/
+	. Ajout de data/sounds/money.wav
+	. Ajout de data/sounds/page.wav
+	. Ajout de data/sounds/pop1.wav
+	. Ajout de data/sounds/pop2.wav
+	. Ajout de data/sounds/rain.wav
+	. Ajout de data/sounds/snow.wav
+	. Ajout de data/sounds/thunder.wav
+
+Marc-Daniel - MISE A JOUR DU CODE
+	. Ajout de musiques et de sons dans le manager audio (audioMgr.py)
+	. Ajout de sons dans le jeu lors d'actions du joueur (sceneGame.py)
+	. Ajout de sons pour le pluie et l'orage (weather.py)
+	. Modification de l'interface de jeu:
+		- Ajout du niveau de pluie, vent et de température
+	. Ajout de musique durant le jeu (sceneGame.py)
+	. Simplification du système pour gagner:
+		Rés. XXX doit être supérieur à Niv. XXX
+	. Modification des crédits et de la vitesse de déroulement (sceneCredits.py)
+	. Equilibrage
+		
+2026-03-23
+
+Marc-Daniel - MISE A JOUR DU CODE
+	. Modification de l'interface de jeu (sceneGame.py):
+		- Afficher de la date -> Année XXX
+		- Température en bas de l'année
+		- "X graines" -> "Vous avez X graines"
+		- Boîte d'examination apparaît lorsque le joueur survole une plante
+		- Suppression de l'option "Examiner" dans le menu contextuel
+		- Ajout d'un espace entre "Améliorer" et "Vendre" pour éviter d'erreur
+		- Déplacement des logs en bas (comme Minecraft)
+	. Modification de l'affichage de l'année dans le récap (sceneRecap.py)
+	. Modification de l'équilibrage (garden.py)
+
+2026-03-22
+
+Marc-Daniel - AJOUT DE FICHIERS
+	. Renommage de `sources/sceneTest2.py` en `sources/sceneGame.py`
+
+Marc-Daniel - MISE A JOUR DU CODE:
+	. Modification sur le gameplay:
+		- Ajout du système de boost des caractéristiques des plantes
+			entre elles dans un carré de 3x3 (garden.py):
+				A B C
+				D E F
+				G H I
+	. Modification de la position du la boîte de message pour examiner (sceneTest2.py)
+		les plantes (sceneTest2.py)
+	. Finalisation de la scène des crédits (sceneCredits.py)
+	. Correction d'un bug (crash lorsqu'on est en améliorer et le plante meurt)
+	. Suppression de la résistance à la maladie (plant.py, garden.py, sceneTest2.py)
+	. Ajout de la compression LZMA utilisé pour les fichiers de sauvegarde (util.py, save.py)
+	. Renommage des fichiers de sauvegarde de `data/save` en `data/garden.save`
+
+2026-03-21
+
+Marc-Daniel - AJOUT DE FICHIERS
+	. Ajout de data/sounds/
+	. Ajout de data/sounds/page.wav
+	. Ajout de sources/audioMgr.py
+	. Ajout de sources/save.py
+
+Marc-Daniel - MISE A JOUR DU CODE:
+	. Ajout crédits (sceneCredits.py)
+	. Intéractions météo plantes (garden.py)
+	. Remplacement `util.nombre_dom()` par `util.clamp()` (util.py)
+	. Système de sauvegarde (save.py)
+		- très simple, propice à de faciles corruption mais c'est fait
+		- données sauvegardées dans `data/save`
+	. Continuation du système audio (audio.py)
+		- ajout de `sound_new()`
+	. Manager des assets audio (audioMgr.py)
+		- pour faciliter le chargement de resources
+	. Sons de changement de scènes (sceneTitle.py, sceneCredits.py)
+	. Amélioration météo (weather.py)
+	. Meilleur système de particules météo (parts.py)
+	. Système d'événement méteo (event.py)
+	. Modification des erreur pour pouvoir continuer en cas de warnings (fault.py)
+
+2026-03-05
+
+Lucas - MISE A JOUR DU CODE:
+	- Documentat
+
+Marc-Daniel - MISE A JOUR DU CODE:
+	- Système de météo approfondi (weather.py)
+	- Plus de truc
+
+Marc-Daniel - NOTES
+	J'ai oublié ce que j'ai ajouté
+
+2026-02-20
+
+Marc-Daniel - SUPPRESSION DE FICHIERS:
+	. Suppression de cpe_font, etc
+
+Marc-Daniel - AJOUT DE FICHIERS:
+	. Ajout de sources/audio.py
+	. Ajout de sources/interp.py
+	. Ajout de sources/configs.py
+	. Ajout de data/fonts/ComicRelief_OFL.txt
+	. Ajout de data/fonts/ComicRelief-Regular.ttf
+
+Marc-Daniel - MISE A JOUR DU CODE:
+	. Modification du compteur de fonctions (tools/fct_count.py)
+	. Modification de la police de base avec globals.GLOBAL_FONT (globals.py)
+	. Début scène Crédits (sceneCredits.py et scenes.py)
+	. Refonte du système météo:
+			- système de particules (pour météo) (parts.py)
+			- ajout système à la météo (weather.py)
+	. petit sytème de monnaie commencé CURRENCY (globals.py)
+	. Ajout fonctions util (money_str, smoothstep) (util.py)
+	. Ajout déplacement caméra fluide avec fonctions interpolation (interp.py et util.py)
+		- Test mouvement caméra (sceneTest2.py)
+	. Implémentation "Déplacer" plante menu
+	. Ajout fonction boutons souris (check_mouse_click/down) (inputs.py)
+	. Création fichier système audio (audio.py)
+	. Renommage de sceneMsg.py en fault.py + fonction `throw`
+	. Vérification fichier entrée dans font.new et textures.new
+	. CORRECTION D'UN GROS PROBLEME DU SYSTEME DE TUILE JARDIN:
+		- Avant une tuile de jardin était accéder avec ["tiles"][x][y] au lieu
+		  de ["tiles"][y][x] (sceneTest2.py et garden.py principalement)
+		- Problème d'affichage mal aligné (garden.py)
+
+2026-02-12
+
+Marc-Daniel - MISE A JOUR DU CODE:
+	- Ajustement du code de date (date.py)
+	- globalité
+			modification de l'en-tête pour Trophées NSI
+	- util.py
+		ajouter docstring sur quelques fonctions
+		modifier en-tête pour suivre la réglementation des trophées NSI
+		enlever `floor_int()`
+		ajout de fonctions
+	- modification de l'écran titre (sceneTitle.py)
+	- modification de l'interface de jeu (sceneTest2.py)
+	- ajout du système de configuration et configs.csv (config.py)
+	- ajout d'un outil pour tester le système ADN (plant_tester.py)
+	- modification du système de plante (plant.py)
+	- nouvelle scène pour afficher des messages/erreurs (sceneMsg.py)
+
+Lucas - MISE A JOUR DU CODE:
+	- Ajout de MONTHS , DAYS et JANUARY = reset(1) dans fichier globals (globals.py)
+
+Lucas - AJOUT DE FICHIERS:
+	- date.py : tout ce qui est lié à la date
+
+2026-02-07
+
+Marc-Daniel - MISE A JOUR DE FICHIERS:
+	- Modification de Concept2:
+		Ajout de nouvelles idées:
+			sauvegarde, configurations avec fichier configs.csv, mode débug et +
+
+2026-02-03
+
+Marc-Daniel - MISE A JOUR DU CODE:
+	- Système de caméra fini en partie (camera.py)
+	- Ajout de interface box (interface.py)
+	- Modifier l'affichage du jardin (garden.py)
+	- affichage de la date (sceneTest2.py)
+
+Marc-Daniel - AJOUT DE FICHIERS
+	- TODO.txt - tâches à faire pour faire avancer le projet
+
+2026-01-30
+
+Marc-Daniel - MISE A JOUR DU CODE:
+	- Début système d'interface avec Context Menu dans sceneTest2 (sceneTest2.py et interface.py)

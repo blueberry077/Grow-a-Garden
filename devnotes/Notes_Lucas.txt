@@ -1,0 +1,94 @@
+2026-03-27
+
+Lucas - AJOUTS DE FICHIERS
+	- Vidéo_Trophées_NSI.mp4 : vidéo de présentation pour les trophées NSI
+
+
+Lucas - MODIFICATIONS DE FICHIERS
+	- Gameplay.html
+	- index.html
+	- code_du_jeu.html : renommé structure_du_projet.html
+
+2026-03-26
+
+Lucas - MODIFICATIONS DE FICHIERS
+	- Diagrammes : nouveaux diagrammes
+	- Architecture.html : ajouts de diagrammes
+	- FAQ.html : Ajout des réponses
+	- gameplay.html : ajout de l'interface du jeu
+	- Ajout d'émojis
+
+2026-03-24
+
+Lucas - AJOUTS DE FICHIERS
+	- Diagrammes : tout les diagrammes pour architeecture.html
+	- Docstring : dossier dans lequel il y a les fichiers .py où j'ai rajouté la docstring c-à-d : weather.py, fade.py, textures.py, date.py, event.py
+
+Lucas - MODIFICATIONS DE FICHIERS 
+	- Architecture.html : ajouts des diagrammes (plus qu'à modifier avec le css)
+	- Code_du_jeu.html : quelques changements (devenu structure du jeu)
+	- FAQ.html : Ajout des questions (plus que les réponses)
+	- index.css : quelques petites modifs
+
+2026-03-23
+
+Lucas - AJOUTS DE FICHIERS
+	- Textures_améliorations : contient les 8 images
+	- 8 images pour les améliorations A_vent.png, A_brulures.png, A_RetentionEau.png et A_Froid.png (le A veut dire Amélioration),	A_vent_Inversé.png, A_brulures_Inversé.png, A_RetentionEau_Inversé.png, A_Froid_Inversé.png
+
+Lucas - MODIFICATIONS DE FICHIERS
+	- FAQ.html : quelques modifications comme une sorte de sommaire similaire à gameplay.html
+	- Doc string dans date.py, weather.py et fade.py 
+
+
+2026-03-19
+
+Lucas - AJOUTS DE FICHIERS 
+	- tout les fichier.py en html
+
+Lucas - MODIFICATION DE FICHIERS
+	- toutes les fichier.py html : (certaines choses ne sont pas finies) mais globalement il y a presque toutes les fonctions pour 					chaque fichier.py
+
+2026-03-05
+
+Lucas - MODIFICATION DE FICHIERS
+	- gameplay.html : ajout de la partie "orage" et son gif et du gif de la partie "ameliorer"
+
+2026-02-27
+
+Lucas - MODIFICATION DE FICHIERS
+	- gameplay.html : changement des explications ( + similaires)
+
+
+2026-02-22
+
+Lucas - AJOUT DE FICHIERS
+	-FAQ.html : questions sur le jeu et architecture
+	-code_du_jeu.html : contient tout les fichier .py
+	-architecture.html
+	-gameplay.html : présente le jeu
+	-fade.html : présente le fichier fade.py (dans docs/code/tools)
+	-index.css : style de toutes les pages
+	-image_du_jeu.png : pour index.html (dans docs/Photos)
+	-gifs : pour gameplay.html (dans docs/Videos)
+
+Lucas - MODIFICATION DE FICHIERS
+	-index.html : Page d'accueil du jeu 
+
+2026-02-26
+
+Lucas - MODIFICATION DE FICHIERS
+	- index.css : Changement de l'arriere-plan (noir), de l'ecriture(blanc) et centrage du Sommaire
+	- architecture.html : Ajout du Sommaire
+	- gameplay.html : Changement du Sommaire
+	- fade.html : changement du bouton (retour a code_du_jeu.html)
+
+2026-02-12
+
+Lucas - MISE A JOUR DU CODE:
+	- Ajout de MONTHS , DAYS et JANUARY = reset(1) dans fichier globals (globals.py)
+
+Lucas - AJOUT DE FICHIERS
+	- Date.py : tout ce qui est lié a la date
+
+
